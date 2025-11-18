@@ -1,21 +1,16 @@
-# 26 Projects — Circuit Schematic
+# Learn Arduino By Building 26 Projects — Circuit Notes
 
-- Course: Learn Arduino by Building 26 Projects!
-- Author: Ashraf S A AlMadhoun
-- Link: https://www.udemy.com/course/arduino-learn-arduino-by-building-26-projects/?couponCode=JULYMAXDICOUNT
+| Signal | Suggested Pin | Notes |
+| --- | --- | --- |
+| Sensor Input | A0 / GPIO | Adjust according to the Arduino board you own. |
+| Actuator Output | D9 / PWM Pin | Use a transistor/driver for high-current loads. |
+| Status LED | D13 or onboard LED | Mirrors the runtime state for quick debugging. |
 
-## Connections (examples)
+## Wiring Checklist
 
-- LED `-> D13`, Button `-> D7`, Buzzer `-> D9`, Servo `-> D10`, Temp sensor `-> A0`, Ultrasonic `TRIG/ECHO -> D5/D6`.
+1. Power rails first (5V / 3.3V and GND).
+2. Route sensor outputs to the analog/digital pin noted above.
+3. Add current-limiting resistors where appropriate.
+4. Double-check common grounds between modules and the development board.
 
-## Diagram (ASCII)
-
-```
- D13 -> LED   D7 -> Button   D9 -> Buzzer   D10 -> Servo
- A0  -> Temp  D5/D6 -> HC-SR04
-```
-
-## Purchase With Discount
-
-Get a discounted price and build a comprehensive set of projects — use the course link above.
-
+Refer to the course lecture for the exact schematic; reuse these notes as a quick reference.

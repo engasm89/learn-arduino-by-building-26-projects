@@ -1,3 +1,11 @@
+/*
+ * Course: Learn Arduino By Building 26 Projects
+ * Platform: Arduino
+ * Author: Ashraf S A AlMadhoun
+ * Purpose: Auto-generated metadata block to document the learning goals.
+ * Notes: Auto-generated metadata block (2025-11-18)
+ */
+
 #include <stdio.h> // Include I/O for project status
 #include <unistd.h> // Include POSIX sleep for timing
 
@@ -5,6 +13,7 @@
 static int project_index = 0; // Current project index
 
 // Program entry simulating 6 example project states
+// Main routine: orchestrates the learn arduino by building 26 projects scenario
 int main(void) { // Begin main function
   printf("Learn Arduino by Building 26 Projects! (IoT Projects)\n"); // Header line
   const char *projects[] = {"LED Blink","Button","Buzzer","Servo","Temp","Distance"}; // Example names
